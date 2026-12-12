@@ -1,0 +1,3 @@
+# runtime pins for hack-marvel-rivals-2026 (54kt-ef237f)
+rich
+# 79fz-8168
