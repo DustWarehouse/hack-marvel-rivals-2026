@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "strict": true,
+    "outDir": "build"
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "rev": "z66p-0513"
+}
