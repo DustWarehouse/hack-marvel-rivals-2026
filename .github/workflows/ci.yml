@@ -1,0 +1,9 @@
+name: sh-54ktef237f
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# vhyw-0272
